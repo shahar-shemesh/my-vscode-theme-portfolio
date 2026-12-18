@@ -26,11 +26,11 @@ const About: React.FC = (props) => {
                         onDragOver={(e) => (e.preventDefault())}
                         onDrop={(e) => (e.preventDefault())}
                     >
-                        Hi there, and welcome to my little corner of the internet!{"\n"}
-                        I'm Shahar – a full-stack developer and computer science graduate with a deep passion for code, creativity, and technology.{"\n"}
-                        I've been fascinated by computers for as long as I can remember, and I always knew this is what I wanted to do.{"\n"}
-                        I love building cool things, solving problems, learning new tools, and creating clean, meaningful experiences –{"\n"}
-                        whether it’s with JavaScript, Python, Node, or whatever comes next. I'm also into music, gadgets, and a good cup of coffee ☕.{"\n"}
+                        Hi there, I'm Shahar!{"\n"}
+                        I'm a Full Stack Software Developer with a B.Sc. in Computer Science (GPA 93).{"\n"}
+                        Since October 2024, I've been working as a Software Developer at the Israeli Ministry of Defense. Before that, I developed web and automation solutions at ABP Consultancy.{"\n"}
+                        I build and maintain web applications, backend services, APIs, and cloud integrations, primarily with TypeScript, React, Node.js, NestJS, PostgreSQL, Elasticsearch, and AWS.{"\n"}
+                        I'm passionate about AI-assisted software engineering. I work with Claude Code, Codex, AI agents, and MCP for planning, implementation, code review, and testing. I care about clean architecture, readable code, and reliable software.{"\n"}
 
                         Feel free to explore my projects, check out my{" "}
                         <a contentEditable={false} href='https://github.com/shahar-shemesh' rel="noreferrer" target='_blank'>GitHub</a>,{" "}

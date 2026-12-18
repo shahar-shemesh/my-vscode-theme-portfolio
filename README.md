@@ -7,7 +7,7 @@
 
 <h2>🚀 Demo</h2>
 
-[https://shahar.site/](https://shahar.site/)
+[https://shahar.cv/](https://shahar.cv/)
 
 <h2>🧐 Features</h2>
 
