@@ -18,7 +18,7 @@ const Header: React.FC = (props) => {
 
         <div className={classes.content}>
           <a href="/" className={classes.myname}>shahar_shemesh</a>
-          <div className={classes.mytitle}>Full Stack developer</div>
+          <div className={classes.mytitle}>Full Stack Developer</div>
         </div>
 
       </div>

@@ -9,15 +9,15 @@ const Card: React.FC<{ item: portfolioProject }> = ({item}) => {
         <div id='card' className={classes.card}>
 
             <div className={classes.image}>
-                <img src={item.src} />
+                <img src={item.src} alt={item.title} />
             </div>
 
             <div className={classes.cardContent}>
                 <p className={classes.name}>
-                    Customer: <span className={classes.fields}>{item.title}</span>
+                    Project: <span className={classes.fields}>{item.title}</span>
                 </p>
                 <p className={classes.technologics}>
-                    Technologics: <span className={classes.fields}>
+                    Technologies: <span className={classes.fields}>
                         {item.technologics.map((tech, index) => (
                             <span className={classes.tech} key={index}>{tech}&nbsp;&nbsp;</span>
                         ))}</span>

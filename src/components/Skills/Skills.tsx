@@ -31,7 +31,7 @@ const Skills: React.FC = (props) => {
             <ul className={classes.stack}>
               {item?.stack?.map((skill, stackIndex: number) => (
                 <li key={stackIndex} className={classes.skillItem}>
-                  <i className={`${classes.icon} bx bx-sm bxl-${typeof skill === 'string' ? skill.toLowerCase() : skill.icon.toLowerCase()}`}></i>
+                  <i className={`${classes.icon} bx bx-sm ${typeof skill === 'string' ? `bxl-${skill.toLowerCase()}` : skill.icon.startsWith('bx-') ? skill.icon : `bxl-${skill.icon.toLowerCase()}`}`}></i>
                   <p className={classes.skillName}>{typeof skill === 'string' ? skill : skill.name}</p>
                 </li>
               ))}
