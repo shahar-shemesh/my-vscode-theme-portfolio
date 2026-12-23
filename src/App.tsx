@@ -8,6 +8,7 @@ import Portfolio from './components/Portfolio/Portfolio';
 import Skills from './components/Skills/Skills';
 import LineNumbers from './components/LineNumbers/LineNumbers';
 import Footer from "./components/Footer/Footer";
+import AgentPanel from "./components/AgentPanel/AgentPanel";
 
 
 
@@ -36,6 +37,8 @@ function App() {
       <Analytics />
 
       <Footer />
+
+      <AgentPanel />
 
     </div>
   );

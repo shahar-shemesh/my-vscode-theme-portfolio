@@ -1,0 +1,280 @@
+.launcher {
+    position: fixed;
+    top: 30vh;
+    right: 1.2rem;
+    z-index: 31;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border: 1px solid var(--tabBorderColor);
+    border-radius: 6px;
+    color: var(--terminalTabFocusColor);
+    background-color: var(--tabColor);
+    /* box-shadow: 0 10px 30px #00000030; */
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+
+    i {
+        font-size: 1.4rem;
+    }
+
+    &:hover,
+    &:focus-visible {
+        border-color: var(--leftLineColorFocus);
+        background-color: var(--skillItemHoverColor);
+        outline: none;
+    }
+}
+
+.launcherOpen {
+    transform: translateX(-22.5rem);
+}
+
+.panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 30;
+    display: grid;
+    grid-template-rows: auto auto auto auto 1fr;
+    width: min(26rem, calc(100vw - 1.5rem));
+    height: 100vh;
+    padding: 0.9rem;
+    box-sizing: border-box;
+    color: var(--textColor);
+    background-color: color-mix(in srgb, var(--pageBackgroung) 94%, #000 6%);
+    border-left: 1px solid var(--borderLineColor);
+    /* box-shadow: -1.2rem 0 3rem #00000035; */
+    transform: translateX(100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: transform 0.32s ease, visibility 0s linear 0.32s, background-color 0.5s ease, color 0.5s ease;
+}
+
+.open {
+    transform: translateX(0);
+    visibility: visible;
+    pointer-events: auto;
+    transition: transform 0.32s ease, background-color 0.5s ease, color 0.5s ease;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 2rem;
+}
+
+.newChat,
+.headerActions button,
+.promptBox button,
+.quickActions button {
+    border: 0;
+    color: var(--terminalTabFocusColor);
+    background-color: transparent;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.newChat {
+    padding: 0.35rem 0.55rem;
+    border-radius: 5px;
+    font-weight: 700;
+    background-color: color-mix(in srgb, var(--tabColor) 72%, var(--textColor) 12%);
+}
+
+.headerActions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.headerActions button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.7rem;
+    height: 1.7rem;
+    border-radius: 5px;
+    color: var(--terminalTabsColor);
+
+    i {
+        font-size: 1.1rem;
+    }
+
+    &:hover,
+    &:focus-visible {
+        color: var(--terminalTabFocusColor);
+        background-color: #ffffff12;
+        outline: none;
+    }
+}
+
+.promptBox {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 0.6rem;
+    min-height: 4.4rem;
+    margin-top: 0.45rem;
+    padding: 0.7rem;
+    border: 1px solid var(--borderLineColor);
+    border-radius: 8px;
+    background-color: color-mix(in srgb, var(--pageBackgroung) 88%, #ffffff 4%);
+}
+
+.promptBox input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    color: var(--textColor);
+    background-color: transparent;
+    font-family: inherit;
+    font-size: 0.9rem;
+    outline: none;
+
+    &::placeholder {
+        color: var(--lineNumbersColor);
+    }
+}
+
+.promptBox button {
+    padding: 0.3rem 0.55rem;
+    border-radius: 5px;
+    background-color: var(--leftLineColor);
+
+    &:hover,
+    &:focus-visible {
+        background-color: var(--leftLineColorFocus);
+        outline: none;
+    }
+}
+
+.runtime {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    margin: 1rem 0 0 1.25rem;
+    color: var(--textColor);
+}
+
+.deviceIcon {
+    display: flex;
+    align-items: center;
+    color: var(--lineNumbersColor);
+}
+
+.quickActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 1.1rem;
+}
+
+.quickActions button {
+    padding: 0.32rem 0.5rem;
+    border: 1px solid var(--borderLineColor);
+    border-radius: 999px;
+    color: var(--terminalTabsColor);
+    background-color: var(--tabColor);
+    font-size: 0.78rem;
+
+    &:hover,
+    &:focus-visible {
+        color: var(--terminalTabFocusColor);
+        border-color: var(--leftLineColor);
+        outline: none;
+    }
+}
+
+.thread {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: 1.1rem;
+    overflow-y: auto;
+    padding-right: 0.2rem;
+}
+
+.message {
+    display: grid;
+    gap: 0.2rem;
+    max-width: 92%;
+    padding: 0.65rem 0.7rem;
+    border: 1px solid var(--borderLineColor);
+    border-radius: 8px;
+    background-color: color-mix(in srgb, var(--tabColor) 78%, transparent);
+
+    span {
+        color: var(--terminalNameColor);
+        font-size: 0.72rem;
+    }
+
+    p {
+        margin: 0;
+        color: var(--textColor);
+        line-height: 1.35rem;
+    }
+}
+
+.userMessage {
+    align-self: flex-end;
+    background-color: color-mix(in srgb, var(--skillItemBackgroundColor) 72%, var(--pageBackgroung) 28%);
+
+    span {
+        color: var(--logoNameColor);
+    }
+}
+
+.backdrop {
+    display: none;
+}
+
+@media only screen and (max-width: 1340px) {
+    .launcher {
+        top: 5.4rem;
+        right: 0.7rem;
+    }
+
+    .launcherOpen {
+        transform: none;
+    }
+
+    .backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 29;
+        display: block;
+        border: 0;
+        background-color: #00000000;
+        pointer-events: none;
+        transition: background-color 0.25s ease;
+    }
+
+    .backdropOpen {
+        background-color: #00000055;
+        pointer-events: auto;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    .launcher {
+        top: 30vh;
+        right: 0.8rem;
+        width: 2.2rem;
+        height: 2.2rem;
+    }
+
+    .panel {
+        width: min(23rem, calc(100vw - 1rem));
+        padding: 0.75rem;
+    }
+
+    .quickActions {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
