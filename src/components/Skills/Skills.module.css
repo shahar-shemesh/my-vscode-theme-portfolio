@@ -126,7 +126,7 @@
     .skills {
         display: flex;
         flex-direction: column;
-        width: 60%;
+        width: auto;
     }
 
     .skillList {
@@ -135,12 +135,24 @@
         gap: 1.5rem;
     }
 
-    .skillItem {
+    .skillItem, .skillItem:last-child {
         padding-right: 0;
+        height: auto;
+        min-height: 1.5rem;
+    }
+
+    .icon {
+        flex-shrink: 0;
+    }
+
+    .skillName {
+        overflow-wrap: anywhere;
     }
 
     .stack {
-        left: 5rem;
+        left: 0;
+        margin-left: clamp(0rem, 100% - 14rem, 5rem);
+        max-width: 22rem;
     }
 
     .subject {
@@ -165,8 +177,8 @@
     }
 
     .skills > ul > div:nth-child(1) > ul {
-        left: 11rem;
-        width: 65%;
+        left: 0;
+        margin-left: clamp(0rem, 100% - 14rem, 11rem);
 
         & .skillItem {
             padding-right: 0;

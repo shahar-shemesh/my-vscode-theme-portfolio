@@ -241,6 +241,17 @@ nav:focus-within {
 
 /************************************ responsive *************************/
 
+@media (max-width: 600px), (max-width: 960px) and (orientation: landscape) {
+  :root {
+    --footer-height: calc(min(12rem, 45dvh) + env(safe-area-inset-bottom));
+    scroll-padding-bottom: var(--footer-height);
+  }
+
+  body {
+    padding-bottom: var(--footer-height);
+  }
+}
+
 @media only screen and (max-width: 600px) {
 
   *:focus {
